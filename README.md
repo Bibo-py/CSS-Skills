@@ -1,2 +1,7 @@
-# CSS-Skills
-showing different CSS skills.
+# Layout-Skills
+## Showing different CSS skills.
+-Flexbox
+-inline-block
+-absolute positioning
+-float
+-html table element layout
